@@ -1,0 +1,18 @@
+package EX8;
+
+public class MainEx8 {
+	public static void main(String[] args) {
+		Oiseau v1 = new Oiseau("mix",3);
+		Avion v2 = new Avion ("rayaner");
+		
+		v1.changerAltitude(10);
+	    v1.voler();
+	    v1.migrer();
+	    
+	    v2.afficherAltitude();
+	    
+	    v2.changerAltitude(120);    
+	    
+	}
+
+}
